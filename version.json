@@ -1,7 +1,7 @@
 {
-  "version": "1.24.0",
+  "version": "1.24.1",
   "date": "2026-12-01",
-  "notes": "Nuevo: Blureo de caras en video. Detecta las caras y las sigue automáticamente aunque se muevan, con blur o pixelado.",
+  "notes": "Al unir en un PDF, ahora podés elegir el nombre del archivo final.",
   "page": "https://santi-br.github.io/shix/",
   "windows": {
     "url": "https://github.com/Santi-br/shix/releases/download/v1.24.0/SHIX-Windows.exe",
@@ -20,6 +20,11 @@
     }
   ],
   "history": [
+    {
+      "version": "1.24.0",
+      "date": "2026-12-01",
+      "notes": "Nuevo: Blureo de caras en video. Detecta las caras y las sigue automáticamente aunque se muevan, con blur o pixelado."
+    },
     {
       "version": "1.23.7",
       "date": "2026-11-26",
@@ -339,9 +344,9 @@
     }
   ],
   "patch": {
-    "url": "https://santi-br.github.io/shix/actualizaciones/1.24.0.tar.gz",
-    "size": 11043344,
-    "sha256": "5193eb19318e28758fad88cd8ccf320eda30ab227bd3ebaecf728a5305b5d03d",
+    "url": "https://santi-br.github.io/shix/actualizaciones/1.24.1.tar.gz",
+    "size": 11043446,
+    "sha256": "fe3fff18524925368673dd9e1b11842613870e3bd3af5f6bb143ecf3a24c2c3e",
     "base": "1.19.0"
   }
 }
