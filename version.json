@@ -1,7 +1,7 @@
 {
-  "version": "1.24.1",
+  "version": "1.24.2",
   "date": "2026-12-01",
-  "notes": "Al unir en un PDF, ahora podés elegir el nombre del archivo final.",
+  "notes": "Al unir en un PDF, ahora podés sacar un archivo de la lista con la X, sin tener que volver a empezar.",
   "page": "https://santi-br.github.io/shix/",
   "windows": {
     "url": "https://github.com/Santi-br/shix/releases/download/v1.24.0/SHIX-Windows.exe",
@@ -20,6 +20,11 @@
     }
   ],
   "history": [
+    {
+      "version": "1.24.1",
+      "date": "2026-12-01",
+      "notes": "Al unir en un PDF, ahora podés elegir el nombre del archivo final."
+    },
     {
       "version": "1.24.0",
       "date": "2026-12-01",
@@ -344,9 +349,9 @@
     }
   ],
   "patch": {
-    "url": "https://santi-br.github.io/shix/actualizaciones/1.24.1.tar.gz",
-    "size": 11043446,
-    "sha256": "fe3fff18524925368673dd9e1b11842613870e3bd3af5f6bb143ecf3a24c2c3e",
+    "url": "https://santi-br.github.io/shix/actualizaciones/1.24.2.tar.gz",
+    "size": 11043489,
+    "sha256": "63ab7fb7fdbe70fd219326e7a7c9794c80587b231a144b4fd8a997ac61426598",
     "base": "1.19.0"
   }
 }
