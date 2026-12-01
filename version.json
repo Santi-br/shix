@@ -4,8 +4,8 @@
   "notes": "Nuevo: Blureo de caras en video. Detecta las caras y las sigue automáticamente aunque se muevan, con blur o pixelado.",
   "page": "https://santi-br.github.io/shix/",
   "windows": {
-    "url": "https://github.com/Santi-br/shix/releases/download/v1.23.7/SHIX-Windows.exe",
-    "size": 418031454
+    "url": "https://github.com/Santi-br/shix/releases/download/v1.24.0/SHIX-Windows.exe",
+    "size": 419003085
   },
   "mac": {
     "url": "https://github.com/Santi-br/shix/releases/download/v1.19.4/MIXTAPE-Mac.dmg",
