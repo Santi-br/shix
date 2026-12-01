@@ -1,7 +1,7 @@
 {
-  "version": "1.24.2",
+  "version": "1.25.0",
   "date": "2026-12-01",
-  "notes": "Al unir en un PDF, ahora podés sacar un archivo de la lista con la X, sin tener que volver a empezar.",
+  "notes": "Blureo de caras en video, rehecho: ahora ponés vos las capas (óvalo o rectángulo) en los momentos que quieras y SHIX interpola el resto, como en CapCut. \"Detectar caras\" sigue estando como ayuda para arrancar más rápido.",
   "page": "https://santi-br.github.io/shix/",
   "windows": {
     "url": "https://github.com/Santi-br/shix/releases/download/v1.24.0/SHIX-Windows.exe",
@@ -20,6 +20,16 @@
     }
   ],
   "history": [
+    {
+      "version": "1.24.3",
+      "date": "2026-12-01",
+      "notes": "Recortar imagen, Blurear, Fondo, Recortar audio/video, Editar/unir video, Ajustar audio+video y A texto ahora dejan elegir el nombre del archivo de salida en la misma pantalla, antes de aplicar."
+    },
+    {
+      "version": "1.24.2",
+      "date": "2026-12-01",
+      "notes": "Al unir en un PDF, ahora podés sacar un archivo de la lista con la X, sin tener que volver a empezar."
+    },
     {
       "version": "1.24.1",
       "date": "2026-12-01",
@@ -349,9 +359,9 @@
     }
   ],
   "patch": {
-    "url": "https://santi-br.github.io/shix/actualizaciones/1.24.2.tar.gz",
-    "size": 11043489,
-    "sha256": "63ab7fb7fdbe70fd219326e7a7c9794c80587b231a144b4fd8a997ac61426598",
+    "url": "https://santi-br.github.io/shix/actualizaciones/1.25.0.tar.gz",
+    "size": 11049844,
+    "sha256": "1aa059802b205a88d77b6e9becf548028185a84b1713dcd9a938ce4d7f25369a",
     "base": "1.19.0"
   }
 }
