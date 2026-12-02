@@ -1,7 +1,7 @@
 {
-  "version": "1.25.2",
+  "version": "1.25.3",
   "date": "2026-12-02",
-  "notes": "Arreglado: en Blurear caras (video), \"Desenfoque\" se veía como un óvalo sin blur en la vista previa (el video final sí blureaba bien). Ahora la vista previa también se ve blureada.",
+  "notes": "Arreglado: en Blurear caras (video), un video vertical se veía a tamaño real en vez de achicarse para entrar en la pantalla.",
   "page": "https://santi-br.github.io/shix/",
   "windows": {
     "url": "https://github.com/Santi-br/shix/releases/download/v1.24.0/SHIX-Windows.exe",
@@ -20,6 +20,11 @@
     }
   ],
   "history": [
+    {
+      "version": "1.25.2",
+      "date": "2026-12-02",
+      "notes": "Arreglado: en Blurear caras (video), \"Desenfoque\" se veía como un óvalo sin blur en la vista previa (el video final sí blureaba bien). Ahora la vista previa también se ve blureada."
+    },
     {
       "version": "1.25.1",
       "date": "2026-12-02",
@@ -369,9 +374,9 @@
     }
   ],
   "patch": {
-    "url": "https://santi-br.github.io/shix/actualizaciones/1.25.2.tar.gz",
+    "url": "https://santi-br.github.io/shix/actualizaciones/1.25.3.tar.gz",
     "size": 11052032,
-    "sha256": "ffa4f9eafcf0392f5bfd3e61cc47ceeb6096928a83204420301ac95732ac3dab",
+    "sha256": "b2e4c445ac6ee78f52083d4787f1a16de824605771a1eb2176d929f161e0f0e0",
     "base": "1.19.0"
   }
 }
