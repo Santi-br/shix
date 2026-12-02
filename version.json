@@ -1,7 +1,7 @@
 {
-  "version": "1.25.1",
+  "version": "1.25.2",
   "date": "2026-12-02",
-  "notes": "\"Detectar caras\" en video sigue la cara cuadro a cuadro (no cada tanto), así no la pierde aunque la cámara se mueva mucho.",
+  "notes": "Arreglado: en Blurear caras (video), \"Desenfoque\" se veía como un óvalo sin blur en la vista previa (el video final sí blureaba bien). Ahora la vista previa también se ve blureada.",
   "page": "https://santi-br.github.io/shix/",
   "windows": {
     "url": "https://github.com/Santi-br/shix/releases/download/v1.24.0/SHIX-Windows.exe",
@@ -20,6 +20,11 @@
     }
   ],
   "history": [
+    {
+      "version": "1.25.1",
+      "date": "2026-12-02",
+      "notes": "\"Detectar caras\" en video sigue la cara cuadro a cuadro (no cada tanto), así no la pierde aunque la cámara se mueva mucho."
+    },
     {
       "version": "1.25.0",
       "date": "2026-12-01",
@@ -364,9 +369,9 @@
     }
   ],
   "patch": {
-    "url": "https://santi-br.github.io/shix/actualizaciones/1.25.1.tar.gz",
-    "size": 11051901,
-    "sha256": "06d1719a3b7033ce477a769d1f0b8dfd549675579bcb5d1429142834c2770717",
+    "url": "https://santi-br.github.io/shix/actualizaciones/1.25.2.tar.gz",
+    "size": 11052032,
+    "sha256": "ffa4f9eafcf0392f5bfd3e61cc47ceeb6096928a83204420301ac95732ac3dab",
     "base": "1.19.0"
   }
 }
