@@ -1,7 +1,7 @@
 {
-  "version": "1.26.0",
+  "version": "1.27.0",
   "date": "2026-12-10",
-  "notes": "Ajustes y mejoras internas.",
+  "notes": "Separar stems (voz/batería/bajo/instrumentos): la primera vez baja la IA (93 MB); después anda sin internet.",
   "page": "https://santi-br.github.io/shix/",
   "windows": {
     "url": "https://github.com/Santi-br/shix/releases/download/v1.24.0/SHIX-Windows.exe",
@@ -20,6 +20,11 @@
     }
   ],
   "history": [
+    {
+      "version": "1.26.0",
+      "date": "2026-12-10",
+      "notes": "Ajustes y mejoras internas."
+    },
     {
       "version": "1.24.3",
       "date": "2026-12-01",
@@ -354,9 +359,9 @@
     }
   ],
   "patch": {
-    "url": "https://santi-br.github.io/shix/actualizaciones/1.26.0.tar.gz",
-    "size": 11041691,
-    "sha256": "af03c66b3abbb1707b934e18b04e7b733e20f73a46e1c0ea650bf4eab4e85801",
+    "url": "https://santi-br.github.io/shix/actualizaciones/1.27.0.tar.gz",
+    "size": 11042633,
+    "sha256": "f433080c3a3bf45d9d3036fa2f5361b401e4402f7ee6371d1be131e3127ad8b5",
     "base": "1.19.0"
   }
 }
