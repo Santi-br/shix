@@ -1,7 +1,7 @@
 {
   "version": "1.26.0",
   "date": "2026-12-10",
-  "notes": "Se sacó \"Blurear caras\" en video: no daba un resultado confiable. El blur de caras en imágenes sigue igual que siempre.",
+  "notes": "Ajustes y mejoras internas.",
   "page": "https://santi-br.github.io/shix/",
   "windows": {
     "url": "https://github.com/Santi-br/shix/releases/download/v1.24.0/SHIX-Windows.exe",
@@ -21,26 +21,6 @@
   ],
   "history": [
     {
-      "version": "1.25.3",
-      "date": "2026-12-02",
-      "notes": "Arreglado: en Blurear caras (video), un video vertical se veía a tamaño real en vez de achicarse para entrar en la pantalla."
-    },
-    {
-      "version": "1.25.2",
-      "date": "2026-12-02",
-      "notes": "Arreglado: en Blurear caras (video), \"Desenfoque\" se veía como un óvalo sin blur en la vista previa (el video final sí blureaba bien). Ahora la vista previa también se ve blureada."
-    },
-    {
-      "version": "1.25.1",
-      "date": "2026-12-02",
-      "notes": "\"Detectar caras\" en video sigue la cara cuadro a cuadro (no cada tanto), así no la pierde aunque la cámara se mueva mucho."
-    },
-    {
-      "version": "1.25.0",
-      "date": "2026-12-01",
-      "notes": "Blureo de caras en video, rehecho: ahora ponés vos las capas (óvalo o rectángulo) en los momentos que quieras y SHIX interpola el resto, como en CapCut. \"Detectar caras\" sigue estando como ayuda para arrancar más rápido."
-    },
-    {
       "version": "1.24.3",
       "date": "2026-12-01",
       "notes": "Recortar imagen, Blurear, Fondo, Recortar audio/video, Editar/unir video, Ajustar audio+video y A texto ahora dejan elegir el nombre del archivo de salida en la misma pantalla, antes de aplicar."
@@ -54,11 +34,6 @@
       "version": "1.24.1",
       "date": "2026-12-01",
       "notes": "Al unir en un PDF, ahora podés elegir el nombre del archivo final."
-    },
-    {
-      "version": "1.24.0",
-      "date": "2026-12-01",
-      "notes": "Nuevo: Blureo de caras en video. Detecta las caras y las sigue automáticamente aunque se muevan, con blur o pixelado."
     },
     {
       "version": "1.23.7",
