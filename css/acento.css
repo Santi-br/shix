@@ -1,0 +1,42 @@
+/* === Acento =================================================================
+   Lo mismo que en la web de venta: el acento de SHIX es coral, usado poco y
+   siempre en lo mismo. Acá los colores del tema los escribe js/main.js como
+   estilo inline, así que --ac y el fondo viven allá; esta hoja solo tiene las
+   reglas que los usan. Para volver atrás, sacá el <link>. */
+
+/* El botón principal: antes era plata, ahora es el acento. */
+.chrome{background:linear-gradient(180deg,var(--ac) 0%,var(--ac2) 100%);color:var(--ac-ink);
+  border:1px solid rgba(255,255,255,.32);
+  box-shadow:inset 0 -2px 0 rgba(0,0,0,.14),0 8px 24px var(--ac-glow)}
+.chrome:hover{box-shadow:inset 0 -2px 0 rgba(0,0,0,.14),0 14px 32px var(--ac-glow)}
+.chrome:active{box-shadow:inset 0 2px 3px rgba(0,0,0,.18),0 3px 8px var(--ac-glow)}
+.chrome::after{background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent)}
+
+/* La tecla Shift: es el gesto que hay que aprender, así que va en acento. */
+.cap{background:linear-gradient(180deg,var(--ac),var(--ac2));color:var(--ac-ink);
+  border-color:rgba(255,255,255,.3);box-shadow:0 4px 12px var(--ac-glow)}
+
+.ul li::before{background:var(--ac)}
+.vshift{border-color:var(--ac) !important;color:var(--ac) !important}
+
+/* === Cómo se usa ===========================================================
+   Va entre el título y la simulación: primero se entiende la idea, después se
+   prueba. Antes la simulación aparecía sin ninguna explicación previa. */
+.eti-ac{display:inline-flex;align-items:center;gap:7px;padding:7px 15px;border-radius:999px;
+  font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;
+  color:var(--ac-ink);background:linear-gradient(180deg,var(--ac),var(--ac2));
+  box-shadow:0 6px 18px var(--ac-glow)}
+.pasos3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px;text-align:left}
+@media (max-width:860px){.pasos3{grid-template-columns:1fr}}
+.paso3{position:relative;padding:28px 26px 26px;border-radius:22px;overflow:hidden}
+.paso3::before{content:"";position:absolute;inset:-1px -1px auto -1px;height:2px;
+  background:linear-gradient(90deg,transparent,var(--ac),transparent)}
+.paso3 .num3{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;
+  border-radius:999px;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:18px;
+  color:var(--ac-ink);background:linear-gradient(180deg,var(--ac),var(--ac2));
+  box-shadow:0 6px 18px var(--ac-glow)}
+.paso3 h3{margin:18px 0 9px;font-size:22px;font-weight:650;letter-spacing:-.2px}
+.paso3 p{margin:0;font-size:15px;line-height:1.55;color:var(--ink2)}
+.paso3-pie{margin:34px 0 0;font-size:16px;color:var(--ink2)}
+.paso3-pie b{color:var(--ink)}
+.flecha-ac{color:var(--ac);font-weight:700}
