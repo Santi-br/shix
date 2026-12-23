@@ -1,7 +1,7 @@
 {
-  "version": "1.27.0",
-  "date": "2026-12-10",
-  "notes": "Separar stems (voz/batería/bajo/instrumentos): la primera vez baja la IA (93 MB); después anda sin internet.",
+  "version": "1.27.1",
+  "date": "2026-12-23",
+  "notes": "La tarjeta elegida de la rueda ahora se enciende con un halo coral, igual que la portada de lo que elegiste.",
   "page": "https://santi-br.github.io/shix/",
   "windows": {
     "url": "https://github.com/Santi-br/shix/releases/download/v1.27.0/SHIX-Windows-1.27.0.exe",
@@ -20,6 +20,11 @@
     }
   ],
   "history": [
+    {
+      "version": "1.27.0",
+      "date": "2026-12-10",
+      "notes": "Separar stems (voz/batería/bajo/instrumentos): la primera vez baja la IA (93 MB); después anda sin internet."
+    },
     {
       "version": "1.26.0",
       "date": "2026-12-10",
@@ -359,9 +364,9 @@
     }
   ],
   "patch": {
-    "url": "https://santi-br.github.io/shix/actualizaciones/1.27.0.tar.gz",
-    "size": 11042633,
-    "sha256": "f433080c3a3bf45d9d3036fa2f5361b401e4402f7ee6371d1be131e3127ad8b5",
+    "url": "https://santi-br.github.io/shix/actualizaciones/1.27.1.tar.gz",
+    "size": 11040285,
+    "sha256": "bf972d266a43e3118929fc69549dc1cc5d6f038ae5486c3f458446b8bbde3211",
     "base": "1.19.0"
   }
 }
