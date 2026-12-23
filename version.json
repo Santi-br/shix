@@ -4,7 +4,7 @@
   "notes": "Separar stems (voz/batería/bajo/instrumentos): la primera vez baja la IA (93 MB); después anda sin internet.",
   "page": "https://santi-br.github.io/shix/",
   "windows": {
-    "url": "https://github.com/Santi-br/shix/releases/download/v1.24.0/SHIX-Windows.exe",
+    "url": "https://github.com/Santi-br/shix/releases/download/v1.24.0/SHIX-Windows-1.24.0.exe",
     "size": 419003085
   },
   "mac": {
