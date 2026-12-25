@@ -1,7 +1,9 @@
 {
-  "version": "1.27.1",
-  "date": "2026-12-23",
-  "notes": "La tarjeta elegida de la rueda ahora se enciende con un halo coral, igual que la portada de lo que elegiste.",
+  "version": "1.27.2",
+  "date": "2026-12-24",
+  "notes": [
+    "Logo y letras nuevas, Ayuda en el inicio, fotos HEIC del iPhone, avisos de error más claros y varios arreglos."
+  ],
   "page": "https://santi-br.github.io/shix/",
   "windows": {
     "url": "https://github.com/Santi-br/shix/releases/download/v1.27.0/SHIX-Windows-1.27.0.exe",
@@ -20,6 +22,11 @@
     }
   ],
   "history": [
+    {
+      "version": "1.27.1",
+      "date": "2026-12-23",
+      "notes": "La tarjeta elegida de la rueda ahora se enciende con un halo coral, igual que la portada de lo que elegiste."
+    },
     {
       "version": "1.27.0",
       "date": "2026-12-10",
@@ -364,9 +371,9 @@
     }
   ],
   "patch": {
-    "url": "https://santi-br.github.io/shix/actualizaciones/1.27.1.tar.gz",
-    "size": 11040285,
-    "sha256": "bf972d266a43e3118929fc69549dc1cc5d6f038ae5486c3f458446b8bbde3211",
+    "url": "https://santi-br.github.io/shix/actualizaciones/1.27.2.tar.gz",
+    "size": 11088828,
+    "sha256": "08e495e29d45b7cd981156773beb2f9b39c3bb75d8f9f584857e65d8af4d025d",
     "base": "1.19.0"
   }
 }
