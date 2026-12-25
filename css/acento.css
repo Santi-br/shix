@@ -40,3 +40,198 @@
 .paso3-pie{margin:34px 0 0;font-size:16px;color:var(--ink2)}
 .paso3-pie b{color:var(--ink)}
 .flecha-ac{color:var(--ac);font-weight:700}
+
+/* ---------------------------------------------------------------
+   La simulación, mientras la arrastrás
+
+   La rueda está hecha de nueve elementos con desenfoque de 22 píxeles.
+   Nueve desenfoques moviéndose a la vez es lo más caro que se le puede
+   pedir a un navegador, y encima la rueda lleva un filtro de saturación
+   por encima cuando estás lejos de ella: un filtro sobre nueve capas
+   desenfocadas multiplica el trabajo.
+
+   Mientras arrastrás, el desenfoque se cambia por un fondo más opaco y
+   el filtro se apaga. Al soltar vuelve todo. Quieta, la rueda se ve
+   exactamente igual que antes.
+   --------------------------------------------------------------- */
+.desk.arrastrando .r-card.glass2,
+.desk.arrastrando .r-pill,
+.desk.arrastrando .r-fmts{
+  backdrop-filter:none;
+  -webkit-backdrop-filter:none;
+  background:rgba(32,29,56,.94);
+}
+.desk.arrastrando .rueda.out{filter:none}
+
+/* ---------------------------------------------------------------
+   La barra de arriba, cuando se encoge al bajar
+
+   La barra animaba a la vez el ancho, el relleno, el radio, la sombra
+   Y el desenfoque. Animar un desenfoque es de lo más caro que hay: el
+   navegador tiene que recalcularlo entero en cada cuadro, y encima acá
+   sobre un elemento que al mismo tiempo está cambiando de tamaño.
+
+   El desenfoque pasa a cambiar de una, sin animarse. En medio de un
+   movimiento de 0,35 s no se nota que el desenfoque saltó de 8 a 3
+   píxeles; lo que sí se nota es que la barra se trabe.
+   --------------------------------------------------------------- */
+.navbar .nav{
+  transition:transform .35s cubic-bezier(.22,1,.36,1),
+             max-width .55s cubic-bezier(.22,1,.36,1),
+             padding .45s cubic-bezier(.22,1,.36,1),
+             border-radius .45s,
+             box-shadow .35s,
+             opacity .35s !important; /* style.css la tiene con !important */
+}
+
+/* ---------------------------------------------------------------
+   Cómo se mueve la simulación
+
+   El archivo del escritorio tenía, en style.css, `transition: left .5s`.
+   Como la posición se reescribía en cada cuadro, esa transición hacía
+   que el archivo PERSIGUIERA al mouse con un suavizado, en lugar de ir
+   pegado. Al pasar el arrastre a transform (para no recalcular la
+   página entera) ese suavizado se perdió y el archivo pasó a ir 1 a 1,
+   rígido. Acá se lo devolvemos, ahora sobre transform.
+
+   De yapa arregla otra cosa: cuando soltás sobre una acción, el archivo
+   volvía de un salto a su lugar. Ahora vuelve deslizándose, porque es
+   la misma transición la que lo lleva.
+   --------------------------------------------------------------- */
+.fi{
+  transition:left .5s cubic-bezier(.22,1,.36,1),
+             top .5s cubic-bezier(.22,1,.36,1),
+             transform .5s cubic-bezier(.22,1,.36,1),
+             background .2s,
+             opacity .3s;
+}
+
+/* La rueda se va como vino, en lugar de desaparecer de golpe: aparecía
+   animada y desaparecía de un saque, y eso se veía como un corte. */
+.rueda.yendose{pointer-events:none;animation:rueFuera 170ms ease forwards}
+@keyframes rueFuera{to{opacity:0}}
+
+/* ---------------------------------------------------------------
+   La aparición y la desaparición de la rueda
+
+   La rueda aparecía animando `filter: blur(8px)` sobre TODO su
+   contenido durante 0,38 s. Animar un desenfoque obliga al navegador a
+   meter la rueda entera en una capa aparte y recalcular el desenfoque
+   en cada cuadro — y la rueda son nueve elementos. Ese era el corte al
+   abrirse.
+
+   Ahora aparece sólo con escala y opacidad, que las resuelve la placa
+   de video sin recalcular nada. El movimiento es el mismo; lo que se
+   va es el desenfoque de la animación, que dura 0,38 s y casi no se ve.
+
+   Y se va como vino, en lugar de desaparecer de golpe.
+   --------------------------------------------------------------- */
+@keyframes ruein{
+  0%  {transform:translate(-50%,-75px) scale(.88); opacity:0}
+  100%{transform:translate(-50%,-75px) scale(1);   opacity:1}
+}
+/* En celular, style.css ya definía la aparición sin desenfoque: el
+   desenfoque animado estaba sólo en la de compu. Pero hay que repetirla
+   acá igual, porque los @keyframes no se cascadean como las reglas
+   normales: de todos los que estén activos gana el ÚLTIMO del documento,
+   y acento.css va después de style.css. Si no estuviera esto, en el
+   celular ganaría la de compu y la rueda terminaría más grande de lo
+   que debe, con un salto al final.
+   Los valores son los de style.css, sin cambiar nada. */
+@media (max-width:720px){
+  @keyframes ruein{
+    0%  {transform:translate(-50%,-75px) scale(.7);  opacity:0}
+    100%{transform:translate(-50%,-75px) scale(.78); opacity:1}
+  }
+}
+
+/* ---------------------------------------------------------------
+   El texto de la tarjeta elegida
+
+   La tarjeta del medio pasaba el texto a `font-weight: 800` de golpe.
+   Dos cosas estaban mal:
+
+   1. La página sólo descargaba Inter Tight en 400, 500, 600 y 700, así
+      que el 800 no existía: medido, el 700 y el 800 dan EXACTAMENTE el
+      mismo ancho. O sea que el 800 nunca se vio; se veía el 700.
+
+   2. El peso de la letra no se puede animar con tipografías de pesos
+      sueltos: salta en un cuadro. Mientras la tarjeta crece suave
+      durante medio segundo, el texto se engorda de un saque y se
+      ensancha 1,77 px. Eso es lo que se ve como que "cambia de forma",
+      y se nota más en la etiqueta más larga, que en vacaciones.jpg es
+      justo "Quitar fondo".
+
+   Ahora Inter Tight se pide como tipografía variable (400..700), que
+   es un solo archivo por alfabeto en vez de cuatro, y el peso viaja de
+   600 a 700 acompañando a la tarjeta en lugar de saltar.
+   --------------------------------------------------------------- */
+.r-lb{
+  font-variation-settings:'wght' 600;
+  transition:font-variation-settings .45s cubic-bezier(.22,1,.36,1);
+}
+.r-card.front .r-lb{
+  font-weight:600;                       /* el peso lo lleva la línea de abajo */
+  font-variation-settings:'wght' 700;
+}
+
+/* ===============================================================
+   El coral, donde se eligió que vaya
+
+   Una sola regla en los dos lados: LO ELEGIDO SE ENCIENDE. El coral
+   nunca rellena ni pinta texto; sólo rodea.
+   =============================================================== */
+
+/* La acción elegida de la rueda: sigue blanca y se enciende.
+   El relleno coral se probó y se descartó: tapaba, y la rueda está
+   pensada incolora (blanco, gris, negro). El halo señala sin tapar. */
+.r-card.front{
+  box-shadow:0 0 0 2px rgba(255,126,107,.9),
+             0 0 30px 6px rgba(255,126,107,.45),
+             inset 0 1px 1px #fff,
+             0 14px 30px rgba(0,0,0,.3);
+}
+
+/* El archivo recién salido.
+   Esto ya existía, pero en verde (#3BE38A), que en esta página quiere
+   decir "sí / incluido" en otros cuatro lugares (.cmp .ok, .vs-hot i,
+   .vs3-r b, .plan-launch). En coral pasa a querer decir "esto es lo
+   nuevo", y de paso se va el único verde de adentro de la simulación. */
+.fi.new .fi-n{
+  background:rgba(255,126,107,.95);
+  color:#2A0D07;
+}
+.fi.new .fi-ic{
+  box-shadow:0 0 0 2px rgba(255,126,107,.9),
+             0 0 22px 4px rgba(255,126,107,.4),
+             0 8px 20px rgba(0,0,0,.3),
+             inset 0 0 0 1px rgba(255,255,255,.35);
+}
+
+/* Las tarjetas de "Todo lo que hace": al elegir profesión, las tuyas
+   se encienden. Antes la única marca era APAGAR las otras, aunque el
+   texto de abajo promete "te marco las que más vas a usar".
+
+   Sólo en la portada: el nombre de abajo no se toca. Se probó también
+   en las letras y quedaba cargado. */
+.t-of .fil .tm.g-of .cv,
+.t-di .fil .tm.g-di .cv,
+.t-mu .fil .tm.g-mu .cv{
+  box-shadow:0 0 0 2px #FF7E6B,
+             0 0 18px 2px rgba(255,126,107,.45),
+             inset 0 1px 0 rgba(255,255,255,.5);
+}
+
+/* El halo de la tarjeta elegida se cortaba arriba y abajo: la tira recorta
+   para esconder las tarjetas de los costados. Ahora recorta sólo a los lados. */
+.r-strip{overflow:visible;overflow-x:clip;overflow-y:visible;-webkit-mask-clip:no-clip;mask-clip:no-clip}
+
+/* Letras y logo (diciembre 2026): títulos en Gloock y textos en Inter Tight.
+   Gloock es más ancha que la letra de antes: por eso va un poco más chica. */
+.serif{font-weight:400!important;letter-spacing:-.01em!important}
+.mx h1.serif,.mx h2.serif{zoom:.84;line-height:1.02!important}
+.mx h1.serif{max-width:none!important;text-wrap:balance}
+.mx .serif:not(h1):not(h2){zoom:.84}
+.plan-u{flex-basis:100%;width:100%}
+.mx h2.serif{text-wrap:balance;padding-bottom:.12em}
+@media(max-width:720px){.desk-note{font-size:18px}}
