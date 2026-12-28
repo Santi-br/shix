@@ -379,6 +379,6 @@
     "url": "https://santi-br.github.io/shix/actualizaciones/1.27.5.tar.gz",
     "size": 11130500,
     "sha256": "d740da43f5d131e22c14a7bfd3cc8ff81d8458c445b8f1cde454d7e9990aa5a7",
-    "base": "1.24.0"
+    "base": "1.19.0"
   }
 }
