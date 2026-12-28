@@ -1,27 +1,32 @@
 {
-  "version": "1.27.2",
-  "date": "2026-12-24",
+  "version": "1.27.5",
+  "date": "2026-12-28",
   "notes": [
-    "Logo y letras nuevas, Ayuda en el inicio, fotos HEIC del iPhone, avisos de error más claros y varios arreglos."
+    "La ventanita de progreso se mueve, se achica y la X cancela. SHIX ya no se traba mientras trabaja la IA, y el editor de video vuelve a exportar."
   ],
   "page": "https://santi-br.github.io/shix/",
   "windows": {
-    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.0/SHIX-Windows-1.27.0.exe",
-    "size": 366155511
+    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.5/SHIX-Windows-1.27.5.exe",
+    "size": 372236153
   },
   "mac": {
-    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.0/SHIX-Mac-1.27.0.tar.gz",
-    "size": 339161784
+    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.5/SHIX-Mac-1.27.5.tar.gz",
+    "size": 337613767
   },
   "extras": [
     {
       "name": "Paquete MIDI Pro",
-      "desc": "Para Windows: piano y voz cantada a MIDI con mucha más precisión. Va en la carpeta MIXTAPE (el instalador completo todavía no se renombró).",
-      "url": "https://github.com/Santi-br/shix/releases/download/v1.19.4/MIXTAPE-MIDI-Pro.exe",
-      "size": 46912908
+      "desc": "Para Windows: piano y voz cantada a MIDI con mucha más precisión.",
+      "url": "https://github.com/Santi-br/shix/releases/download/v1.27.5/SHIX-MIDI-Pro.exe",
+      "size": 46934188
     }
   ],
   "history": [
+    {
+      "version": "1.27.2",
+      "date": "2026-12-24",
+      "notes": "Logo y letras nuevas, Ayuda en el inicio, fotos HEIC del iPhone, avisos de error más claros y varios arreglos."
+    },
     {
       "version": "1.27.1",
       "date": "2026-12-23",
@@ -371,9 +376,9 @@
     }
   ],
   "patch": {
-    "url": "https://santi-br.github.io/shix/actualizaciones/1.27.2.tar.gz",
-    "size": 11088828,
-    "sha256": "08e495e29d45b7cd981156773beb2f9b39c3bb75d8f9f584857e65d8af4d025d",
-    "base": "1.19.0"
+    "url": "https://santi-br.github.io/shix/actualizaciones/1.27.5.tar.gz",
+    "size": 11130500,
+    "sha256": "d740da43f5d131e22c14a7bfd3cc8ff81d8458c445b8f1cde454d7e9990aa5a7",
+    "base": "1.24.0"
   }
 }

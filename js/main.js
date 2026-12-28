@@ -620,7 +620,7 @@ let V = null; const urls = {};
 fetch('version.json', { cache: 'no-store' }).then(r => r.json()).then(v => {
   V = v; urls.win = (v.windows || {}).url; urls.mac = (v.mac || {}).url;
   const mp = (v.extras || []).find?.(x => /midi/i.test(x.name || x.label || x.url || ''));
-  urls.midipro = mp ? mp.url : 'https://github.com/Santi-br/shix/releases/latest/download/MIXTAPE-MIDI-Pro.exe';
+  urls.midipro = mp ? mp.url : 'https://github.com/Santi-br/shix/releases/latest/download/SHIX-MIDI-Pro.exe';
   paintNovs();
 }).catch(() => {});
 document.addEventListener('click', (e) => { const a = e.target.closest && e.target.closest('[data-dl]'); if (!a) return; const u = urls[a.getAttribute('data-dl')]; if (u) { e.preventDefault(); e.stopPropagation(); location.href = u; } }, true);
