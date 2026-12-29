@@ -1,27 +1,32 @@
 {
-  "version": "1.27.7",
-  "date": "2026-12-28",
+  "version": "1.27.8",
+  "date": "2026-12-29",
   "notes": [
-    "Las actualizaciones ahora se buscan en dos lugares y el botón «Bajar la nueva» la instala directo, sin mandarte a la web."
+    "La píldora de carga vuelve a responder en Windows: se puede pausar, cancelar y mover siempre. SHIX abre más rápido y el carrusel se ve mejor en Mac."
   ],
   "page": "https://santi-br.github.io/shix/",
   "windows": {
-    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.7/SHIX-Windows-1.27.7.exe",
-    "size": 372241269
+    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.8/SHIX-Windows-1.27.8.exe",
+    "size": 373167901
   },
   "mac": {
-    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.7/SHIX-Mac-1.27.7.tar.gz",
-    "size": 337617993
+    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.8/SHIX-Mac-1.27.8.tar.gz",
+    "size": 339757573
   },
   "extras": [
     {
       "name": "Paquete MIDI Pro",
       "desc": "Para Windows: piano y voz cantada a MIDI con mucha más precisión.",
-      "url": "https://github.com/Santi-br/shix/releases/download/v1.27.7/SHIX-MIDI-Pro.exe",
-      "size": 46934189
+      "url": "https://github.com/Santi-br/shix/releases/download/v1.27.8/SHIX-MIDI-Pro.exe",
+      "size": 47051437
     }
   ],
   "history": [
+    {
+      "version": "1.27.7",
+      "date": "2026-12-28",
+      "notes": "Las actualizaciones ahora se buscan en dos lugares y el botón «Bajar la nueva» la instala directo, sin mandarte a la web."
+    },
     {
       "version": "1.27.6",
       "date": "2026-12-28",
@@ -386,9 +391,9 @@
     }
   ],
   "patch": {
-    "url": "https://santi-br.github.io/shix/actualizaciones/1.27.7.tar.gz",
-    "size": 11136404,
-    "sha256": "470fd46ffe63f8a495429f435ad857ab9f55fafb1a1353c1a49ca370a15c6811",
+    "url": "https://santi-br.github.io/shix/actualizaciones/1.27.8.tar.gz",
+    "size": 11137551,
+    "sha256": "1b867c20a828b8085fca0efe4ba6c64061c74a74e5860e6baf4e671aa9c18106",
     "base": "1.19.0"
   }
 }
