@@ -36,6 +36,10 @@ y abre el navegador en `http://localhost:5473/`. Hace falta un servidor (no sirv
   de la página en vez de taparla entera. Si ves algo parecido (una regla de CSS que no aplica), revisá que no
   haya texto HTML colado en los `.css`.
 
+- Las preguntas están escritas en `index.html` (con `data-tema`, para el buscador); `js/main.js` solo las abre,
+  las cierra y filtra. El buscador aparece recién cuando se cargan `js/buscador-palabras.js` y `js/buscador.js`.
+- `js/tutorial-mac.js` + `css/tutorial-mac.css`: el dibujo animado de "La Mac me pide permiso".
+
 ## Probar
 - Sintaxis: `node --check js/main.js`.
 - En el navegador: el gate (clave incorrecta/correcta), la demo de arrastrar + Shift (hay que arrastrar de

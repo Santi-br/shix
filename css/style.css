@@ -118,7 +118,26 @@ body{margin:0}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .faq button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:none;color:var(--ink);font:500 18px 'Inter Tight',sans-serif;padding:20px 0;cursor:pointer;text-align:left}
-.fa{border-top:1px solid var(--line)}
+.fa{border-top:1px solid var(--line);scroll-margin-top:110px}
+/* buscador de las preguntas */
+.fa[hidden],.faq[hidden],.fa-bus[hidden],.fa-bus [hidden],.fa-nada[hidden]{display:none}
+.fa-bus{display:flex;align-items:center;gap:12px;height:50px;margin:0 0 16px;padding:0 5px 0 16px;border:1px solid var(--line);border-radius:14px;color:var(--ink2);transition:border-color .2s}
+.fa-bus:hover{border-color:var(--ink3)}
+.fa-bus:focus-within{border-color:var(--ac);outline:1px solid var(--ac)}
+.fa-bus>svg{flex:none}
+.fa-bus input{flex:1;min-width:0;height:100%;padding:0;border:0;outline:0;background:none;color:var(--ink);font:400 17px 'Inter Tight',sans-serif;-webkit-appearance:none;appearance:none}
+.fa-bus input::placeholder{color:var(--ink2);opacity:1}
+.fa-bus input::-webkit-search-cancel-button{display:none}
+.fa-bus button{flex:none;display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:10px;background:none;color:var(--ink2);cursor:pointer}
+.fa-bus button:hover{color:var(--ink)}
+.fa-bus button:focus-visible{outline:2px solid var(--ac);outline-offset:-2px}
+.fa-dice{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.fa-nada{padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:16px;line-height:1.6;color:var(--ink2)}
+.fa-nada p{margin:0}
+.fa-nada p:first-child{color:var(--ink);font-size:18px;font-weight:500}
+.fa-nada a{color:var(--ink);text-decoration-color:var(--ac);text-underline-offset:4px}
+.faq h3{margin:0;font-size:inherit;font-weight:inherit}
+.faq{border-bottom:1px solid var(--line)}
 .fa-x{font-size:20px;color:var(--ink3);transition:transform .45s cubic-bezier(.22,1,.36,1),color .3s;flex:none}
 .fa.open .fa-x{transform:rotate(45deg);color:var(--ink)}
 .fa-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.22,1,.36,1)}

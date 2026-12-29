@@ -11,6 +11,7 @@
 <link rel="apple-touch-icon" href="icon-512.png">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Gloock&family=Instrument+Sans:wght@600;700&family=Inter+Tight:wght@400..700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/tutorial-mac.css">
 <link rel="stylesheet" href="css/acento.css">
 </head>
 <body>
@@ -37,6 +38,7 @@
 <a href="#bajar" data-dl="mac" class="ghost" style="padding: 15px 24px; font-size: 16px">Bajar para Mac</a>
 </div>
 <p style="margin: 0; font-size: 13px; color: var(--ink3)">Versión para amigos: trae todo, sin claves. Por favor no compartas el link.</p>
+<p style="margin: -6px 0 0; font-size: 14px; line-height: 1.5; color: var(--ink3)">¿Te sale un aviso al instalarla? <a href="#faq" data-aviso style="color: var(--ink2); text-decoration: underline; text-underline-offset: 3px">Mirá qué tocar</a></p>
 </section>
 
 <!-- COMO SE USA -->
@@ -146,9 +148,33 @@
 <!-- FAQ -->
 <section id="faq" class="wrap" style="padding-top: clamp(80px, 10vw, 140px)">
 <h2 class="serif" style="margin: 0 0 16px; font-size: clamp(42px, 6vw, 76px); line-height: .95">Preguntas.</h2>
-<div class="faq">
-<div id="faq-list"></div>
-<div style="border-top: 1px solid var(--line)"></div>
+<!-- Buscador: lo muestra y lo mueve js/main.js; sin JavaScript no aparece.
+     data-tema le dice a js/buscador.js de qué trata cada pregunta. -->
+<div class="fa-bus" id="faqBus" role="search" hidden>
+<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M13.2 13.2 17 17M8.600 14.700a6.100 6.100 0 1 0 0-12.200 6.100 6.100 0 0 0 0 12.200z"/></svg>
+<input type="search" id="faqQ" placeholder="Buscá una respuesta..." aria-label="Buscar en las preguntas" aria-controls="faqList" autocomplete="off" enterkeyhint="search">
+<button type="button" id="faqBorrar" aria-label="Borrar la búsqueda" hidden><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M5 5l10 10M15 5 5 15"/></svg></button>
+</div>
+<p class="fa-dice" id="faqDice" aria-live="polite"></p>
+<div class="fa-nada" id="faqNada" hidden><p>No encontramos respuestas para esa búsqueda.</p><p>Probá con otras palabras o preguntale a Santi.</p></div>
+<div class="faq" id="faqList">
+<div class="fa" data-tema="uso"><h3><button type="button" aria-expanded="false"><span>¿Cómo se usa?</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>Arrastrás un archivo, apretás Shift sin soltarlo y elegís la herramienta que querés usar.</p></div></div></div>
+<div class="fa" data-tema="gratis"><h3><button type="button" aria-expanded="false"><span>¿Es gratis?</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>Sí, para vos. Esta es la versión para amigos: trae todo, sin claves ni límites.</p></div></div></div>
+<div class="fa" data-tema="instalar"><h3><button type="button" aria-expanded="false"><span>¿Cómo la instalo?</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>En Windows, bajá el .exe, abrilo, elegí la carpeta (por ejemplo, el Escritorio) y abrí SHIX.exe. En Mac, doble clic al archivo que bajaste y arrastrá la app a Aplicaciones.</p></div></div></div>
+<div class="fa" data-tema="sin-internet"><h3><button type="button" aria-expanded="false"><span>¿Funciona sin internet?</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>Sí, todo se procesa en tu compu. Internet se usa para buscar actualizaciones, bajar los paquetes de IA la primera vez y, si usás Bajar de un link, para bajar eso.</p></div></div></div>
+<div class="fa" data-tema="privacidad"><h3><button type="button" aria-expanded="false"><span>¿Mis archivos se suben a algún lado?</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>No. Todo se procesa en tu compu. Solo se conecta a internet para buscar actualizaciones, bajar los paquetes de IA la primera vez y, si usás Bajar de un link, para bajar eso.</p></div></div></div>
+<div class="fa" data-tema="sistemas"><h3><button type="button" aria-expanded="false"><span>¿En qué sistemas anda?</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>En Windows 10 y 11, y en Mac con chip Apple (M1 o más nuevo). En las Mac con Intel, no.</p></div></div></div>
+<!-- Este aviso corresponde a una app SIN firmar. Cuando se firme, sacarlo (y el enlace de arriba de todo). -->
+<div class="fa" id="aviso-windows" data-tema="aviso-windows"><h3><button type="button" aria-expanded="false"><span>Windows me muestra un aviso al abrirla</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>Puede aparecer «Windows protegió tu PC». Es porque la app no está firmada todavía. Si la bajaste de esta web, tocá Más información → Ejecutar de todas formas. Si el navegador frena la descarga, elegí Conservar. Es solo al instalarla.</p></div></div></div>
+<div class="fa" id="aviso-mac" data-tema="aviso-mac"><h3><button type="button" aria-expanded="false"><span>La Mac me pide permiso al abrirla</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>La primera vez la Mac pide permiso. Se hace una sola vez, así:</p></div></div></div>
+<div class="fa" data-tema="placa"><h3><button type="button" aria-expanded="false"><span>¿Qué compu necesito?</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>Cualquier compu con Windows 10/11 o Mac anda para convertir, comprimir y PDF. Lo de IA (stems, MIDI, texto, mejorar) va mucho más rápido con placa de video NVIDIA o en una Mac con chip Apple.</p></div></div></div>
+<div class="fa" data-tema="originales"><h3><button type="button" aria-expanded="false"><span>¿Toca mis archivos originales?</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>Nunca. El resultado se guarda al lado del original, con otro nombre.</p></div></div></div>
+<div class="fa" data-tema="tamano-video"><h3><button type="button" aria-expanded="false"><span>¿Hay un tamaño máximo de video?</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>SHIX no pone un límite. Depende del espacio libre y de la potencia de tu compu: cuanto más pesado el video, más tarda.</p></div></div></div>
+<div class="fa" data-tema="actualizar"><h3><button type="button" aria-expanded="false"><span>¿Cómo se actualiza?</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>Sola. SHIX se fija si hay una versión nueva, la baja y te avisa: tocás el aviso y reinicia en la nueva. Si alguna vez hace falta bajarla completa, el aviso te lleva.</p></div></div></div>
+<div class="fa" data-tema="desinstalar"><h3><button type="button" aria-expanded="false"><span>¿Cómo la desinstalo?</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>Cerrá SHIX y borrá su carpeta en Windows, o mandala de Aplicaciones a la Papelera en Mac. Tus archivos no se borran.</p></div></div></div>
+<div class="fa" data-tema="celular"><h3><button type="button" aria-expanded="false"><span>¿Hay app para el celular?</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>Todavía no, pero está en camino: va a funcionar desde Compartir en Android y iPhone, para convertir y mandar archivos a tu compu.</p></div></div></div>
+<div class="fa" data-tema="rueda"><h3><button type="button" aria-expanded="false"><span>No me aparece la rueda</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>Arrastrá el archivo y, sin soltarlo, apretá Shift (o la tecla que elijas en Ajustes). Funciona desde el Explorador, el escritorio y el navegador; en Ajustes podés activar que funcione desde cualquier programa.</p></div></div></div>
+<div class="fa" data-tema="algo-no-anda"><h3><button type="button" aria-expanded="false"><span>¿Algo no anda?</span><span class="fa-x mono" aria-hidden="true">+</span></button></h3><div class="fa-b"><div><p>Escribile a Santi. Si podés, mandale una captura y qué archivo estabas usando.</p></div></div></div>
 </div>
 </section>
 
@@ -180,6 +206,11 @@
 </form>
 </div>
 
+<!-- Buscador de preguntas: cuando estén los archivos, sacar este comentario y dejar las dos líneas antes de main.js.
+<script src="js/buscador-palabras.js"></script>
+<script src="js/buscador.js"></script>
+-->
 <script src="js/main.js"></script>
+<script src="js/tutorial-mac.js"></script>
 </body>
 </html>
