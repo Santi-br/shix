@@ -373,3 +373,8 @@ box-shadow:0 40px 90px var(--shadow)}
 .pielinks{display:flex;flex-direction:column;align-items:flex-end;gap:16px;font-size:14px;color:var(--ink2)}
 .piefila{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
 @media (max-width:720px){.pielinks{align-items:flex-start}}
+/* título de Preguntas con el buscador al lado; en pantallas angostas, debajo y a lo ancho */
+.faq-cab{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;margin:0 0 16px}
+.faq-cab .fa-bus{margin:0}
+@media (min-width:1200px){.faq-cab h2{flex:none}.faq-cab .fa-bus{flex:0 1 300px;min-width:0;height:44px;gap:9px;padding-left:14px;margin-top:10px}.faq-cab .fa-bus input{font-size:15px}.faq-cab .fa-bus button{width:34px;height:34px}}
+@media (max-width:1199px){.faq-cab{flex-direction:column;align-items:stretch}}

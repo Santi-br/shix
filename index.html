@@ -171,13 +171,15 @@
 
 <!-- FAQ -->
 <section id="faq" class="wrap" style="padding-top: clamp(80px, 10vw, 140px)">
-<h2 class="serif" style="margin: 0 0 16px; font-size: clamp(42px, 6vw, 76px); line-height: .95">Preguntas frecuentes sobre SHIX</h2>
 <!-- Buscador: lo muestra y lo mueve js/main.js; sin JavaScript no aparece.
      data-tema le dice a js/buscador.js de qué trata cada pregunta. -->
+<div class="faq-cab">
+<h2 class="serif" style="margin: 0 0 0; font-size: clamp(42px, 6vw, 76px); line-height: .95">Preguntas frecuentes sobre SHIX</h2>
 <div class="fa-bus" id="faqBus" role="search" hidden>
 <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M13.2 13.2 17 17M8.600 14.700a6.100 6.100 0 1 0 0-12.200 6.100 6.100 0 0 0 0 12.200z"/></svg>
 <input type="search" id="faqQ" placeholder="Buscá una respuesta..." aria-label="Buscar en las preguntas" aria-controls="faqList" autocomplete="off" enterkeyhint="search">
 <button type="button" id="faqBorrar" aria-label="Borrar la búsqueda" hidden><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M5 5l10 10M15 5 5 15"/></svg></button>
+</div>
 </div>
 <p class="fa-dice" id="faqDice" aria-live="polite"></p>
 <div class="fa-nada" id="faqNada" hidden><p>No encontramos respuestas para esa búsqueda.</p><p>Probá con otras palabras o preguntale a Santi.</p></div>
