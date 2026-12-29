@@ -1,27 +1,32 @@
 {
-  "version": "1.27.6",
+  "version": "1.27.7",
   "date": "2026-12-28",
   "notes": [
-    "Comprimir y convertir videos es mucho más rápido con placa NVIDIA o Mac con chip Apple, los lotes de fotos y audios van de a varios, y ahora podés pausar."
+    "Las actualizaciones ahora se buscan en dos lugares y el botón «Bajar la nueva» la instala directo, sin mandarte a la web."
   ],
   "page": "https://santi-br.github.io/shix/",
   "windows": {
-    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.6/SHIX-Windows-1.27.6.exe",
-    "size": 372242952
+    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.7/SHIX-Windows-1.27.7.exe",
+    "size": 372241269
   },
   "mac": {
-    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.6/SHIX-Mac-1.27.6.tar.gz",
-    "size": 337617414
+    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.7/SHIX-Mac-1.27.7.tar.gz",
+    "size": 337617993
   },
   "extras": [
     {
       "name": "Paquete MIDI Pro",
       "desc": "Para Windows: piano y voz cantada a MIDI con mucha más precisión.",
-      "url": "https://github.com/Santi-br/shix/releases/download/v1.27.6/SHIX-MIDI-Pro.exe",
-      "size": 46934188
+      "url": "https://github.com/Santi-br/shix/releases/download/v1.27.7/SHIX-MIDI-Pro.exe",
+      "size": 46934189
     }
   ],
   "history": [
+    {
+      "version": "1.27.6",
+      "date": "2026-12-28",
+      "notes": "Comprimir y convertir videos es mucho más rápido con placa NVIDIA o Mac con chip Apple, los lotes de fotos y audios van de a varios, y ahora podés pausar."
+    },
     {
       "version": "1.27.5",
       "date": "2026-12-28",
@@ -381,9 +386,9 @@
     }
   ],
   "patch": {
-    "url": "https://santi-br.github.io/shix/actualizaciones/1.27.6.tar.gz",
-    "size": 11135589,
-    "sha256": "6dbf5e7f731866185ae8ef717dcd0d4e2b6039d49a9ccd1aec748f27e684a202",
+    "url": "https://santi-br.github.io/shix/actualizaciones/1.27.7.tar.gz",
+    "size": 11136404,
+    "sha256": "470fd46ffe63f8a495429f435ad857ab9f55fafb1a1353c1a49ca370a15c6811",
     "base": "1.19.0"
   }
 }
