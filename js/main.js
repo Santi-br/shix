@@ -317,7 +317,7 @@ function render() {
   poner(clearresRoot, v.hasResults ? '<button class="clear-res glass2" data-action="clear-res">Borrar resultados</button>' : '');
 
   fullRoot.innerHTML = v.showFull
-    ? '<div class="full glass2"><b>Llegaste al máximo de la prueba</b><span>Son 6 archivos a la vez. Borrá alguno para seguir probando, o bajá SHIX y usala con tus archivos de verdad.</span><div class="full-b"><button class="full-btn" data-action="clear-res">Borrar resultados</button><a class="full-btn hot" href="#bajar" data-action="close-full">Bajar</a></div></div>'
+    ? '<div class="full glass2"><b>Llegaste al máximo de la prueba</b><span>Son 6 archivos a la vez. Borrá alguno para seguir probando, o descargá SHIX y usala con tus archivos de verdad.</span><div class="full-b"><button class="full-btn" data-action="clear-res">Borrar resultados</button><a class="full-btn hot" href="#bajar" data-action="close-full">Descargar</a></div></div>'
     : '';
 
   workRoot.innerHTML = v.showWork
@@ -597,7 +597,7 @@ fetch('version.json', { cache: 'no-store' }).then(r => r.json()).then(v => {
   V = v; urls.win = (v.windows || {}).url; urls.mac = (v.mac || {}).url;
   const mp = (v.extras || []).find?.(x => /midi/i.test(x.name || x.label || x.url || ''));
   urls.midipro = mp ? mp.url : 'https://github.com/Santi-br/shix/releases/latest/download/SHIX-MIDI-Pro.zip';
-  paintNovs();
+  paintNovs(); document.getElementById('pieVersion').textContent = 'SHIX para amigos ' + v.version;
 }).catch(() => {});
 document.addEventListener('click', (e) => { const a = e.target.closest && e.target.closest('[data-dl]'); if (!a) return; const u = urls[a.getAttribute('data-dl')]; if (u) { e.preventDefault(); e.stopPropagation(); location.href = u; } }, true);
 // color de fondo del celu (barra de arriba y lo que se ve al estirar): igual al de la página, de noche y de día

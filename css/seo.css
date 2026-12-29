@@ -1,0 +1,11 @@
+/* Los títulos descriptivos (los que leen los buscadores), más chicos que las frases de SHIX. */
+.h-desc{margin:0;text-wrap:balance;font:500 clamp(19px,2.1vw,26px)/1.3 'Inter Tight',sans-serif;color:var(--ink);letter-spacing:-.2px}
+.h-of{font-size:19px;margin-bottom:16px}
+.h-priv,.h-pr{font-size:17px;font-weight:600;margin-bottom:8px}
+.h-pr{margin:14px 0 0;font-weight:500;color:var(--ink2)}
+.h-pasos{margin:0 0 10px;font-weight:400}
+.h-pasos .serif{display:block;margin-top:16px;font-size:clamp(36px,5.2vw,64px);line-height:.96}
+.en-detalle{display:flex;flex-wrap:wrap;gap:8px 22px;margin:14px 0 0;font-size:16px;color:var(--ink2)}
+.en-detalle a{color:var(--ink);text-decoration-color:var(--ac);text-underline-offset:4px}
+.faq h3{margin:0;font-size:inherit;font-weight:inherit}
+.faq{border-bottom:1px solid var(--line)}

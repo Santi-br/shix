@@ -8,14 +8,13 @@
   if (!casa) return;
   var item = document.getElementById('aviso-mac');
 
-  var PASOS = [
-    ['Abrí lo que bajaste', 'Doble clic en el archivo .tar.gz.'],
-    ['Pasala a Aplicaciones', 'Arrastrá SHIX hasta la carpeta.'],
-    ['Abrila y tocá Listo', 'La Mac avisa que no la conoce. Es normal.'],
-    ['Andá a Privacidad y seguridad', 'Está en Configuración del Sistema.'],
-    ['Tocá Abrir de todos modos', 'Está al final de esa pantalla.'],
-    ['Confirmá que sos vos', 'Con tu contraseña o Touch ID. No te lo pide más.']
-  ];
+  // los pasos están escritos en la página (se leen aunque este archivo no cargue); acá se pasan al dibujo
+  var fijo = casa.querySelector('.tutmac-fijo');
+  if (!fijo) return;
+  var PASOS = Array.prototype.map.call(fijo.children, function (li) {
+    return [li.querySelector('b').textContent.replace(/\.$/, ''), li.querySelector('span').textContent];
+  });
+  fijo.remove();
   var DURA = 4200;
 
   function app(x, y, t) {
