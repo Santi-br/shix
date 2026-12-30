@@ -1,27 +1,32 @@
 {
-  "version": "1.27.8",
-  "date": "2026-12-29",
+  "version": "1.27.10",
+  "date": "2026-12-30",
   "notes": [
-    "La píldora de carga vuelve a responder en Windows: se puede pausar, cancelar y mover siempre. SHIX abre más rápido y el carrusel se ve mejor en Mac."
+    "\"Buscar actualizaciones\" y los errores ahora se ven en un cartelito de SHIX. Los GIF siguen animados al recortarlos, rotarlos o cambiarles el tamaño, el paquete MIDI Pro se reconoce solo y la píldora de carga se mueve sin trabarse."
   ],
   "page": "https://santi-br.github.io/shix/",
   "windows": {
-    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.8/SHIX-Windows-1.27.8.exe",
-    "size": 373167901
+    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.10/SHIX-Windows-1.27.10.exe",
+    "size": 376063449
   },
   "mac": {
-    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.8/SHIX-Mac-1.27.8.tar.gz",
-    "size": 339757573
+    "url": "https://github.com/Santi-br/shix/releases/download/v1.27.10/SHIX-Mac-1.27.10.tar.gz",
+    "size": 339763362
   },
   "extras": [
     {
       "name": "Paquete MIDI Pro",
       "desc": "Para Windows: piano y voz cantada a MIDI con mucha más precisión.",
-      "url": "https://github.com/Santi-br/shix/releases/download/v1.27.8/SHIX-MIDI-Pro.exe",
-      "size": 47051437
+      "url": "https://github.com/Santi-br/shix/releases/download/v1.27.10/SHIX-MIDI-Pro.zip",
+      "size": 48033553
     }
   ],
   "history": [
+    {
+      "version": "1.27.8",
+      "date": "2026-12-29",
+      "notes": "La píldora de carga vuelve a responder en Windows: se puede pausar, cancelar y mover siempre. SHIX abre más rápido y el carrusel se ve mejor en Mac."
+    },
     {
       "version": "1.27.7",
       "date": "2026-12-28",
@@ -391,9 +396,9 @@
     }
   ],
   "patch": {
-    "url": "https://santi-br.github.io/shix/actualizaciones/1.27.8.tar.gz",
-    "size": 11137551,
-    "sha256": "1b867c20a828b8085fca0efe4ba6c64061c74a74e5860e6baf4e671aa9c18106",
+    "url": "https://santi-br.github.io/shix/actualizaciones/1.27.10.tar.gz",
+    "size": 11144188,
+    "sha256": "589d44a327de094bf4b8884fad9a959222aa5fcdcd752d2f627877f892da863d",
     "base": "1.19.0"
   }
 }
